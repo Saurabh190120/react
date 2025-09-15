@@ -1,0 +1,18 @@
+{
+  "user": [
+    {
+      "id": "1",
+      "name": "saurabh",
+      "email": "saurabh@gmail.com",
+      "mobile": 977077524,
+      "password": 1234
+    },
+    {
+      "id": "9de0",
+      "name": "Saurabh Chaudhary",
+      "email": "saurabhgurjar1901@gmail.com",
+      "mobile": 456666,
+      "password": 1234
+    }
+  ]
+}
